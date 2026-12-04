@@ -1,0 +1,201 @@
+project_id,program,cpi_m3,spi_m3,overrun,risk_score
+PRJ-002,Infrastructure,0.957,0.731,1,0.36
+PRJ-003,Infrastructure,1.039,0.988,0,0.033
+PRJ-004,Commercial Analytics,0.92,0.737,1,0.838
+PRJ-012,Commercial Analytics,0.997,0.964,0,0.006
+PRJ-014,Digital Health,1.009,0.842,0,0.044
+PRJ-019,Digital Health,0.953,0.804,0,0.297
+PRJ-020,Finance Transformation,1.002,0.846,0,0.151
+PRJ-023,Clinical Operations,0.988,1.009,0,0.066
+PRJ-024,Clinical Operations,0.993,0.891,0,0.034
+PRJ-026,Clinical Operations,1.022,1.084,0,0.013
+PRJ-028,Finance Transformation,0.878,0.811,1,0.938
+PRJ-029,Finance Transformation,1.006,1.079,0,0.012
+PRJ-030,Finance Transformation,0.99,0.984,0,0.001
+PRJ-032,Finance Transformation,0.947,0.873,1,0.655
+PRJ-034,Commercial Analytics,0.929,0.714,1,0.903
+PRJ-035,Commercial Analytics,0.989,0.913,0,0.006
+PRJ-038,Infrastructure,0.994,0.826,0,0.064
+PRJ-042,Clinical Operations,0.978,0.94,0,0.044
+PRJ-044,Digital Health,0.954,0.932,1,0.132
+PRJ-046,Infrastructure,1.004,0.898,0,0.145
+PRJ-050,Digital Health,0.922,0.912,1,0.893
+PRJ-056,Commercial Analytics,0.987,0.959,0,0.01
+PRJ-060,Finance Transformation,0.974,0.86,0,0.046
+PRJ-061,Clinical Operations,1.047,1.09,0,0.001
+PRJ-063,Clinical Operations,0.945,0.941,1,0.75
+PRJ-064,Clinical Operations,0.946,0.871,1,0.516
+PRJ-066,Digital Health,0.985,0.93,0,0.019
+PRJ-067,Digital Health,1.028,1.096,0,0.019
+PRJ-068,Digital Health,0.955,0.845,1,0.134
+PRJ-069,Commercial Analytics,1.051,0.982,0,0.01
+PRJ-070,Infrastructure,0.904,0.987,1,0.748
+PRJ-071,Commercial Analytics,1.028,0.986,0,0.004
+PRJ-072,Clinical Operations,1.044,1.039,0,0.007
+PRJ-076,Digital Health,1.033,0.965,0,0.012
+PRJ-077,Infrastructure,0.994,0.827,0,0.07
+PRJ-078,Commercial Analytics,0.991,0.949,0,0.064
+PRJ-080,Digital Health,0.936,0.752,1,0.776
+PRJ-081,Finance Transformation,0.925,0.788,1,0.785
+PRJ-087,Commercial Analytics,0.904,0.659,1,0.847
+PRJ-088,Commercial Analytics,0.944,0.727,1,0.764
+PRJ-090,Infrastructure,1.025,0.872,0,0.023
+PRJ-091,Digital Health,0.907,0.746,1,0.952
+PRJ-093,Finance Transformation,0.987,1.006,0,0.007
+PRJ-094,Digital Health,0.994,1.168,0,0.077
+PRJ-097,Infrastructure,0.977,0.843,0,0.105
+PRJ-099,Infrastructure,1.014,0.927,0,0.018
+PRJ-100,Commercial Analytics,0.995,1.02,0,0.022
+PRJ-106,Digital Health,1.007,0.823,0,0.073
+PRJ-107,Infrastructure,0.959,0.995,0,0.122
+PRJ-109,Finance Transformation,1.046,1.07,0,0.011
+PRJ-110,Clinical Operations,0.989,0.967,0,0.035
+PRJ-111,Clinical Operations,0.969,0.875,0,0.096
+PRJ-115,Finance Transformation,0.992,0.825,0,0.12
+PRJ-117,Finance Transformation,0.898,0.793,1,0.943
+PRJ-119,Clinical Operations,1.026,1.033,0,0.001
+PRJ-124,Infrastructure,0.928,0.774,1,0.88
+PRJ-125,Finance Transformation,0.959,0.757,1,0.452
+PRJ-127,Commercial Analytics,0.909,0.957,1,0.672
+PRJ-131,Clinical Operations,0.953,0.668,0,0.409
+PRJ-134,Finance Transformation,0.952,0.858,0,0.252
+PRJ-136,Digital Health,0.944,0.824,1,0.889
+PRJ-138,Commercial Analytics,0.954,1.056,0,0.281
+PRJ-140,Clinical Operations,0.951,0.697,0,0.691
+PRJ-141,Digital Health,1.01,0.954,0,0.041
+PRJ-145,Finance Transformation,1.007,0.992,0,0.022
+PRJ-146,Commercial Analytics,1.012,0.859,0,0.14
+PRJ-147,Digital Health,1.049,1.122,0,0.043
+PRJ-149,Finance Transformation,0.956,0.633,1,0.388
+PRJ-156,Commercial Analytics,0.931,0.891,1,0.731
+PRJ-161,Finance Transformation,0.922,0.789,1,0.929
+PRJ-162,Digital Health,0.95,0.883,1,0.467
+PRJ-165,Clinical Operations,0.953,0.88,0,0.394
+PRJ-168,Digital Health,0.99,1.075,0,0.023
+PRJ-169,Clinical Operations,0.93,0.821,1,0.858
+PRJ-170,Commercial Analytics,0.982,0.711,0,0.268
+PRJ-173,Finance Transformation,1.026,1.126,0,0.014
+PRJ-178,Finance Transformation,1.045,0.884,0,0.051
+PRJ-179,Clinical Operations,0.875,0.899,1,0.857
+PRJ-180,Clinical Operations,1.006,0.909,0,0.032
+PRJ-181,Infrastructure,0.893,0.779,1,0.956
+PRJ-182,Digital Health,0.985,1.127,0,0.014
+PRJ-185,Finance Transformation,1.009,1.15,0,0.029
+PRJ-186,Finance Transformation,0.962,1.014,0,0.019
+PRJ-187,Infrastructure,1.011,0.991,0,0.024
+PRJ-188,Finance Transformation,1.025,0.912,0,0.043
+PRJ-192,Infrastructure,0.983,0.774,0,0.281
+PRJ-193,Digital Health,0.99,0.82,0,0.053
+PRJ-194,Digital Health,0.933,0.951,0,0.679
+PRJ-199,Commercial Analytics,0.976,0.786,0,0.286
+PRJ-200,Digital Health,1.05,1.008,0,0.017
+PRJ-001,Commercial Analytics,1.024,0.864,0,0.037
+PRJ-005,Finance Transformation,0.932,1.05,1,0.779
+PRJ-006,Infrastructure,0.971,0.985,0,0.068
+PRJ-007,Commercial Analytics,1.046,1.072,0,0.004
+PRJ-008,Clinical Operations,0.999,1.015,0,0.05
+PRJ-009,Digital Health,0.991,0.84,0,0.057
+PRJ-010,Clinical Operations,0.905,0.739,1,0.961
+PRJ-011,Clinical Operations,0.963,0.94,0,0.131
+PRJ-013,Commercial Analytics,1.041,1.017,0,0.007
+PRJ-015,Finance Transformation,1.049,1.026,0,0.0
+PRJ-016,Commercial Analytics,1.001,0.957,0,0.039
+PRJ-017,Digital Health,0.974,0.736,0,0.306
+PRJ-018,Infrastructure,1.002,0.998,0,0.011
+PRJ-021,Commercial Analytics,0.932,0.778,1,0.735
+PRJ-022,Clinical Operations,0.924,0.944,1,0.822
+PRJ-025,Infrastructure,0.951,0.808,1,0.351
+PRJ-027,Commercial Analytics,0.995,0.903,0,0.032
+PRJ-031,Finance Transformation,0.985,0.971,0,0.021
+PRJ-033,Finance Transformation,1.027,0.846,0,0.064
+PRJ-036,Infrastructure,1.015,0.862,0,0.037
+PRJ-037,Infrastructure,0.925,0.846,1,0.931
+PRJ-039,Clinical Operations,0.976,0.829,0,0.118
+PRJ-040,Commercial Analytics,0.894,0.795,1,0.926
+PRJ-041,Finance Transformation,0.907,0.736,1,0.925
+PRJ-043,Commercial Analytics,0.948,0.801,0,0.661
+PRJ-045,Commercial Analytics,0.962,0.978,0,0.027
+PRJ-047,Digital Health,0.95,0.87,0,0.809
+PRJ-048,Digital Health,0.962,0.998,0,0.079
+PRJ-049,Finance Transformation,1.033,0.962,0,0.001
+PRJ-051,Digital Health,0.983,0.934,0,0.01
+PRJ-052,Finance Transformation,1.051,0.826,0,0.033
+PRJ-053,Commercial Analytics,1.043,1.18,0,0.058
+PRJ-054,Finance Transformation,0.97,1.121,0,0.024
+PRJ-055,Commercial Analytics,0.947,0.788,0,0.85
+PRJ-057,Commercial Analytics,1.016,0.984,0,0.0
+PRJ-058,Infrastructure,1.024,1.008,0,0.002
+PRJ-059,Finance Transformation,1.028,0.883,0,0.053
+PRJ-062,Finance Transformation,0.98,0.906,0,0.075
+PRJ-065,Commercial Analytics,0.924,0.952,1,0.861
+PRJ-073,Infrastructure,0.989,1.051,0,0.053
+PRJ-074,Clinical Operations,0.896,0.725,1,0.962
+PRJ-075,Finance Transformation,0.997,1.012,0,0.008
+PRJ-079,Infrastructure,0.949,0.867,1,0.493
+PRJ-082,Clinical Operations,0.959,0.901,0,0.209
+PRJ-083,Commercial Analytics,0.952,0.884,0,0.215
+PRJ-084,Commercial Analytics,0.962,0.967,0,0.032
+PRJ-085,Digital Health,0.915,0.938,1,0.76
+PRJ-086,Finance Transformation,1.022,1.025,0,0.037
+PRJ-089,Infrastructure,0.921,0.885,1,0.639
+PRJ-092,Infrastructure,0.946,0.862,1,0.734
+PRJ-095,Clinical Operations,1.031,0.989,0,0.0
+PRJ-096,Finance Transformation,0.965,0.882,0,0.115
+PRJ-098,Finance Transformation,0.98,1.049,0,0.017
+PRJ-101,Infrastructure,0.927,0.931,1,0.791
+PRJ-102,Clinical Operations,1.063,1.164,0,0.046
+PRJ-103,Infrastructure,0.949,0.826,1,0.606
+PRJ-104,Finance Transformation,0.986,0.835,0,0.112
+PRJ-105,Digital Health,0.974,1.11,0,0.038
+PRJ-108,Clinical Operations,0.98,1.071,0,0.068
+PRJ-112,Digital Health,0.949,0.749,1,0.726
+PRJ-113,Clinical Operations,0.974,0.94,0,0.019
+PRJ-114,Commercial Analytics,1.047,0.991,0,0.031
+PRJ-116,Clinical Operations,0.983,0.904,0,0.044
+PRJ-118,Commercial Analytics,1.007,0.993,0,0.0
+PRJ-120,Finance Transformation,1.047,1.003,0,0.004
+PRJ-121,Finance Transformation,0.972,1.154,1,0.025
+PRJ-122,Infrastructure,0.996,1.147,0,0.0
+PRJ-123,Finance Transformation,1.045,1.108,0,0.003
+PRJ-126,Infrastructure,0.946,0.901,0,0.607
+PRJ-128,Digital Health,1.045,0.983,0,0.0
+PRJ-129,Finance Transformation,0.894,0.825,1,0.925
+PRJ-130,Finance Transformation,0.947,1.054,1,0.469
+PRJ-132,Clinical Operations,0.961,1.038,0,0.012
+PRJ-133,Digital Health,1.02,1.062,0,0.049
+PRJ-135,Commercial Analytics,0.923,0.957,1,0.656
+PRJ-137,Finance Transformation,1.022,0.994,0,0.005
+PRJ-139,Commercial Analytics,1.033,0.986,0,0.0
+PRJ-142,Infrastructure,1.027,0.86,0,0.016
+PRJ-143,Digital Health,1.05,1.093,0,0.001
+PRJ-144,Clinical Operations,1.02,0.818,0,0.08
+PRJ-148,Infrastructure,0.999,0.956,0,0.072
+PRJ-150,Digital Health,1.074,1.115,0,0.007
+PRJ-151,Commercial Analytics,0.939,0.867,1,0.723
+PRJ-152,Commercial Analytics,0.977,0.824,0,0.216
+PRJ-153,Finance Transformation,1.036,1.195,0,0.058
+PRJ-154,Commercial Analytics,0.966,0.796,0,0.178
+PRJ-155,Infrastructure,0.961,0.799,0,0.315
+PRJ-157,Commercial Analytics,0.908,0.836,1,0.77
+PRJ-158,Finance Transformation,0.944,0.921,0,0.784
+PRJ-159,Clinical Operations,0.972,0.852,0,0.145
+PRJ-160,Digital Health,1.024,0.933,0,0.026
+PRJ-163,Infrastructure,0.993,0.946,0,0.178
+PRJ-164,Commercial Analytics,0.993,0.897,0,0.025
+PRJ-166,Finance Transformation,0.965,0.884,0,0.1
+PRJ-167,Digital Health,0.959,0.849,0,0.307
+PRJ-171,Commercial Analytics,0.967,0.913,0,0.046
+PRJ-172,Infrastructure,1.024,1.168,0,0.057
+PRJ-174,Finance Transformation,1.026,1.097,0,0.037
+PRJ-175,Digital Health,0.982,0.81,0,0.056
+PRJ-176,Clinical Operations,0.956,0.968,0,0.171
+PRJ-177,Commercial Analytics,0.955,0.897,0,0.238
+PRJ-183,Commercial Analytics,0.917,0.832,1,0.764
+PRJ-184,Commercial Analytics,0.992,1.002,0,0.11
+PRJ-189,Finance Transformation,0.978,1.104,0,0.005
+PRJ-190,Clinical Operations,0.994,0.901,0,0.018
+PRJ-191,Finance Transformation,0.995,1.042,0,0.001
+PRJ-195,Infrastructure,0.903,0.87,1,0.771
+PRJ-196,Clinical Operations,1.021,0.951,0,0.011
+PRJ-197,Commercial Analytics,1.043,0.882,0,0.029
+PRJ-198,Digital Health,0.892,0.73,1,0.967

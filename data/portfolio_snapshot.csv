@@ -1,0 +1,201 @@
+project_id,program,pm,complexity,vendor_dependent,team_size,scope_changes_q1,bac_k,month,cpi,spi,eac_k,forecast_overrun_k,rag
+PRJ-002,Infrastructure,PM-18,5,1,27,1,5094.0,12,0.898,1.007,5670.0,576.0,Red
+PRJ-003,Infrastructure,PM-18,1,0,11,3,2580.0,12,1.065,0.997,2422.0,-158.0,Green
+PRJ-004,Commercial Analytics,PM-18,4,1,10,4,2522.0,12,0.843,0.936,2993.0,471.0,Red
+PRJ-012,Commercial Analytics,PM-11,2,0,20,0,4236.0,12,1.0,0.983,4236.0,0.0,Green
+PRJ-014,Digital Health,PM-02,3,1,17,0,2670.0,12,1.069,1.129,2498.0,-172.0,Green
+PRJ-019,Digital Health,PM-15,5,0,16,1,2379.0,12,0.935,1.144,2545.0,166.0,Amber
+PRJ-020,Finance Transformation,PM-12,3,0,35,2,11473.0,12,1.01,0.907,11354.0,-119.0,Amber
+PRJ-023,Clinical Operations,PM-14,4,1,7,1,1374.0,12,0.97,1.002,1416.0,42.0,Green
+PRJ-024,Clinical Operations,PM-11,5,0,18,1,4951.0,12,0.963,0.944,5139.0,188.0,Green
+PRJ-026,Clinical Operations,PM-11,1,0,24,2,3764.0,12,1.013,0.675,3717.0,-47.0,Red
+PRJ-028,Finance Transformation,PM-09,5,1,30,2,6677.0,12,0.807,0.933,8278.0,1601.0,Red
+PRJ-029,Finance Transformation,PM-19,2,0,32,0,10418.0,12,0.976,1.049,10678.0,260.0,Green
+PRJ-030,Finance Transformation,PM-20,1,1,18,2,3758.0,12,0.936,0.994,4014.0,256.0,Amber
+PRJ-032,Finance Transformation,PM-19,4,0,34,1,7529.0,12,0.889,1.027,8472.0,943.0,Red
+PRJ-034,Commercial Analytics,PM-03,5,1,38,0,7321.0,12,0.865,0.924,8468.0,1147.0,Red
+PRJ-035,Commercial Analytics,PM-13,4,0,17,0,6339.0,12,0.981,0.945,6464.0,125.0,Green
+PRJ-038,Infrastructure,PM-09,3,0,9,3,2182.0,12,1.02,0.92,2139.0,-43.0,Amber
+PRJ-042,Clinical Operations,PM-13,1,1,40,1,12640.0,12,0.965,0.966,13100.0,460.0,Green
+PRJ-044,Digital Health,PM-15,4,0,9,2,1700.0,12,0.903,1.217,1882.0,182.0,Amber
+PRJ-046,Infrastructure,PM-12,4,1,30,1,9568.0,12,0.993,0.931,9635.0,67.0,Green
+PRJ-050,Digital Health,PM-17,4,1,38,2,8177.0,12,0.823,1.023,9930.0,1753.0,Red
+PRJ-056,Commercial Analytics,PM-04,2,1,40,1,8289.0,12,0.997,1.013,8310.0,21.0,Green
+PRJ-060,Finance Transformation,PM-20,2,1,10,2,3310.0,12,0.942,0.904,3515.0,205.0,Amber
+PRJ-061,Clinical Operations,PM-08,2,0,23,0,4630.0,12,1.096,1.014,4223.0,-407.0,Green
+PRJ-063,Clinical Operations,PM-06,5,0,39,1,10257.0,12,0.884,0.967,11601.0,1344.0,Red
+PRJ-064,Clinical Operations,PM-02,3,1,20,2,3387.0,12,0.907,1.376,3736.0,349.0,Amber
+PRJ-066,Digital Health,PM-09,2,1,31,0,9328.0,12,0.958,0.972,9737.0,409.0,Green
+PRJ-067,Digital Health,PM-04,1,0,35,1,9895.0,12,1.047,1.054,9451.0,-444.0,Green
+PRJ-068,Digital Health,PM-14,2,1,11,0,3062.0,12,0.903,0.917,3393.0,331.0,Amber
+PRJ-069,Commercial Analytics,PM-07,1,0,20,1,3090.0,12,1.126,1.006,2743.0,-347.0,Green
+PRJ-070,Infrastructure,PM-02,5,0,37,0,10051.0,12,0.853,0.993,11783.0,1732.0,Red
+PRJ-071,Commercial Analytics,PM-11,2,0,31,0,7395.0,12,1.04,1.005,7109.0,-286.0,Green
+PRJ-072,Clinical Operations,PM-06,3,0,12,0,2153.0,12,1.065,0.999,2021.0,-132.0,Green
+PRJ-076,Digital Health,PM-11,3,0,6,0,1092.0,12,1.041,1.117,1049.0,-43.0,Green
+PRJ-077,Infrastructure,PM-15,5,0,13,1,2545.0,12,0.994,0.972,2560.0,15.0,Green
+PRJ-078,Commercial Analytics,PM-08,3,1,21,1,3999.0,12,0.965,1.166,4144.0,145.0,Green
+PRJ-080,Digital Health,PM-11,5,1,5,1,1047.0,12,0.88,0.874,1189.0,142.0,Red
+PRJ-081,Finance Transformation,PM-20,4,1,8,1,1600.0,12,0.89,1.149,1799.0,199.0,Red
+PRJ-087,Commercial Analytics,PM-11,5,1,13,5,3631.0,12,0.854,0.809,4254.0,623.0,Red
+PRJ-088,Commercial Analytics,PM-19,5,1,20,3,3754.0,12,0.892,1.621,4210.0,456.0,Red
+PRJ-090,Infrastructure,PM-20,3,0,6,2,1012.0,12,1.076,1.374,941.0,-71.0,Green
+PRJ-091,Digital Health,PM-20,4,1,38,2,9141.0,12,0.791,1.011,11552.0,2411.0,Red
+PRJ-093,Finance Transformation,PM-15,1,1,14,0,5079.0,12,0.981,1.004,5177.0,98.0,Green
+PRJ-094,Digital Health,PM-10,1,0,36,0,6916.0,12,1.022,1.017,6764.0,-152.0,Green
+PRJ-097,Infrastructure,PM-15,1,1,28,3,8274.0,12,0.949,0.929,8718.0,444.0,Amber
+PRJ-099,Infrastructure,PM-12,3,1,6,1,2137.0,12,1.027,0.955,2082.0,-55.0,Green
+PRJ-100,Commercial Analytics,PM-17,5,0,18,0,2342.0,12,0.96,0.929,2440.0,98.0,Green
+PRJ-106,Digital Health,PM-07,4,0,5,1,1617.0,12,0.952,0.883,1698.0,81.0,Amber
+PRJ-107,Infrastructure,PM-12,2,1,40,2,8581.0,12,0.918,1.006,9345.0,764.0,Amber
+PRJ-109,Finance Transformation,PM-05,1,0,35,2,9795.0,12,1.119,1.043,8750.0,-1045.0,Green
+PRJ-110,Clinical Operations,PM-19,4,0,8,1,1217.0,12,0.949,1.111,1282.0,65.0,Amber
+PRJ-111,Clinical Operations,PM-12,5,1,10,1,3492.0,12,0.931,0.92,3752.0,260.0,Amber
+PRJ-115,Finance Transformation,PM-14,4,0,26,2,8504.0,12,0.959,0.885,8870.0,366.0,Amber
+PRJ-117,Finance Transformation,PM-10,4,1,38,2,10053.0,12,0.804,0.854,12507.0,2454.0,Red
+PRJ-119,Clinical Operations,PM-19,1,1,10,1,2104.0,12,1.057,0.961,1991.0,-113.0,Green
+PRJ-124,Infrastructure,PM-06,5,1,23,1,4292.0,12,0.884,1.152,4855.0,563.0,Red
+PRJ-125,Finance Transformation,PM-09,5,1,32,2,6581.0,12,0.907,1.014,7254.0,673.0,Amber
+PRJ-127,Commercial Analytics,PM-02,3,1,34,0,9087.0,12,0.83,0.976,10945.0,1858.0,Red
+PRJ-131,Clinical Operations,PM-02,5,1,21,1,5777.0,12,0.918,0.816,6291.0,514.0,Red
+PRJ-134,Finance Transformation,PM-20,3,1,18,2,2897.0,12,0.935,1.405,3100.0,203.0,Amber
+PRJ-136,Digital Health,PM-18,4,0,33,1,8585.0,12,0.886,0.893,9694.0,1109.0,Red
+PRJ-138,Commercial Analytics,PM-17,2,0,36,3,11147.0,12,0.94,1.025,11861.0,714.0,Amber
+PRJ-140,Clinical Operations,PM-04,5,1,10,3,2909.0,12,0.923,0.837,3152.0,243.0,Red
+PRJ-141,Digital Health,PM-04,4,0,13,0,3681.0,12,1.005,0.978,3663.0,-18.0,Green
+PRJ-145,Finance Transformation,PM-13,3,0,24,2,6276.0,12,0.999,0.995,6285.0,9.0,Green
+PRJ-146,Commercial Analytics,PM-18,4,0,40,0,9557.0,12,1.022,1.027,9348.0,-209.0,Green
+PRJ-147,Digital Health,PM-06,1,0,39,1,9016.0,12,1.11,0.934,8123.0,-893.0,Green
+PRJ-149,Finance Transformation,PM-02,4,1,13,2,3125.0,12,0.901,0.747,3470.0,345.0,Red
+PRJ-156,Commercial Analytics,PM-11,5,1,22,1,5890.0,12,0.903,0.954,6526.0,636.0,Amber
+PRJ-161,Finance Transformation,PM-07,5,1,33,1,7102.0,12,0.834,0.959,8516.0,1414.0,Red
+PRJ-162,Digital Health,PM-03,5,1,5,1,986.0,12,0.903,1.347,1092.0,106.0,Amber
+PRJ-165,Clinical Operations,PM-19,4,1,16,0,4092.0,12,0.924,0.987,4429.0,337.0,Amber
+PRJ-168,Digital Health,PM-03,3,1,6,0,1882.0,12,0.985,1.043,1910.0,28.0,Green
+PRJ-169,Clinical Operations,PM-19,5,1,23,0,6856.0,12,0.874,0.875,7848.0,992.0,Red
+PRJ-170,Commercial Analytics,PM-01,5,1,12,1,4112.0,12,0.974,0.81,4223.0,111.0,Red
+PRJ-173,Finance Transformation,PM-15,1,0,35,1,7702.0,12,1.102,1.051,6991.0,-711.0,Green
+PRJ-178,Finance Transformation,PM-12,2,1,34,0,12422.0,12,1.078,0.926,11525.0,-897.0,Green
+PRJ-179,Clinical Operations,PM-06,4,1,40,1,7704.0,12,0.782,0.991,9857.0,2153.0,Red
+PRJ-180,Clinical Operations,PM-09,2,1,32,1,8067.0,12,0.995,0.939,8111.0,44.0,Green
+PRJ-181,Infrastructure,PM-03,5,1,34,2,9884.0,12,0.799,0.851,12377.0,2493.0,Red
+PRJ-182,Digital Health,PM-09,1,0,30,2,7161.0,12,0.964,0.931,7429.0,268.0,Green
+PRJ-185,Finance Transformation,PM-20,2,0,29,2,10242.0,12,1.067,1.089,9597.0,-645.0,Green
+PRJ-186,Finance Transformation,PM-14,1,1,29,2,8044.0,12,0.949,1.003,8476.0,432.0,Amber
+PRJ-187,Infrastructure,PM-08,2,0,40,1,15654.0,12,1.029,0.994,15209.0,-445.0,Green
+PRJ-188,Finance Transformation,PM-06,3,1,31,2,7339.0,12,1.018,0.993,7206.0,-133.0,Green
+PRJ-192,Infrastructure,PM-10,4,1,10,3,1331.0,12,0.926,1.561,1437.0,106.0,Amber
+PRJ-193,Digital Health,PM-15,1,1,7,2,2220.0,12,0.975,0.89,2278.0,58.0,Amber
+PRJ-194,Digital Health,PM-19,1,1,31,2,6083.0,12,0.911,0.988,6678.0,595.0,Amber
+PRJ-199,Commercial Analytics,PM-09,5,1,34,1,11007.0,12,0.932,0.879,11806.0,799.0,Amber
+PRJ-200,Digital Health,PM-07,3,0,26,0,5923.0,12,1.094,1.003,5416.0,-507.0,Green
+PRJ-001,Commercial Analytics,PM-13,3,1,15,2,4443.0,12,1.012,0.94,4392.0,-51.0,Green
+PRJ-005,Finance Transformation,PM-20,4,0,36,1,9769.0,12,0.885,1.017,11035.0,1266.0,Red
+PRJ-006,Infrastructure,PM-07,3,1,32,1,7554.0,12,0.93,0.992,8124.0,570.0,Amber
+PRJ-007,Commercial Analytics,PM-16,1,0,25,1,5661.0,12,1.11,1.031,5100.0,-561.0,Green
+PRJ-008,Clinical Operations,PM-06,3,0,32,2,8420.0,12,0.994,1.0,8474.0,54.0,Green
+PRJ-009,Digital Health,PM-18,3,1,15,1,2775.0,12,0.932,0.946,2978.0,203.0,Amber
+PRJ-010,Clinical Operations,PM-19,5,1,30,2,5907.0,12,0.847,0.937,6975.0,1068.0,Red
+PRJ-011,Clinical Operations,PM-09,4,0,11,2,2861.0,12,0.943,0.997,3035.0,174.0,Amber
+PRJ-013,Commercial Analytics,PM-03,1,0,9,2,2202.0,12,1.104,1.009,1995.0,-207.0,Green
+PRJ-015,Finance Transformation,PM-04,2,0,16,1,2586.0,12,1.117,0.989,2315.0,-271.0,Green
+PRJ-016,Commercial Analytics,PM-01,4,1,19,1,3377.0,12,0.978,1.045,3454.0,77.0,Green
+PRJ-017,Digital Health,PM-08,5,1,21,1,7084.0,12,0.915,0.809,7745.0,661.0,Red
+PRJ-018,Infrastructure,PM-20,2,1,5,0,1241.0,12,0.998,0.999,1244.0,3.0,Green
+PRJ-021,Commercial Analytics,PM-15,3,1,20,2,4905.0,12,0.892,0.954,5497.0,592.0,Red
+PRJ-022,Clinical Operations,PM-02,4,0,24,3,4883.0,12,0.845,1.017,5780.0,897.0,Red
+PRJ-025,Infrastructure,PM-03,5,0,39,1,11136.0,12,0.899,0.893,12384.0,1248.0,Red
+PRJ-027,Commercial Analytics,PM-14,3,0,4,2,1338.0,12,0.999,0.944,1339.0,1.0,Green
+PRJ-031,Finance Transformation,PM-08,3,0,5,2,1666.0,12,0.953,0.981,1749.0,83.0,Green
+PRJ-033,Finance Transformation,PM-05,4,1,13,0,3871.0,12,1.037,0.917,3732.0,-139.0,Amber
+PRJ-036,Infrastructure,PM-04,1,1,18,2,5335.0,12,1.033,0.927,5167.0,-168.0,Green
+PRJ-037,Infrastructure,PM-07,5,0,33,1,9182.0,12,0.867,0.907,10588.0,1406.0,Red
+PRJ-039,Clinical Operations,PM-14,5,1,5,0,1619.0,12,0.981,0.896,1650.0,31.0,Amber
+PRJ-040,Commercial Analytics,PM-17,5,1,32,2,4930.0,12,0.796,1.147,6194.0,1264.0,Red
+PRJ-041,Finance Transformation,PM-18,5,1,38,0,7991.0,12,0.836,1.008,9554.0,1563.0,Red
+PRJ-043,Commercial Analytics,PM-20,5,0,8,1,1450.0,12,0.927,1.145,1565.0,115.0,Amber
+PRJ-045,Commercial Analytics,PM-18,3,1,16,2,3976.0,12,0.915,0.992,4345.0,369.0,Amber
+PRJ-047,Digital Health,PM-03,5,0,37,0,7227.0,12,0.932,0.984,7751.0,524.0,Amber
+PRJ-048,Digital Health,PM-05,3,1,34,1,7987.0,12,0.933,1.001,8557.0,570.0,Amber
+PRJ-049,Finance Transformation,PM-09,1,0,17,1,4496.0,12,1.118,0.979,4021.0,-475.0,Green
+PRJ-051,Digital Health,PM-09,2,1,13,0,3593.0,12,0.978,0.962,3674.0,81.0,Green
+PRJ-052,Finance Transformation,PM-01,2,0,8,1,1891.0,12,1.112,1.026,1700.0,-191.0,Green
+PRJ-053,Commercial Analytics,PM-09,1,0,20,1,4317.0,12,1.125,0.726,3838.0,-479.0,Red
+PRJ-054,Finance Transformation,PM-14,1,1,7,1,1794.0,12,0.963,1.073,1862.0,68.0,Green
+PRJ-055,Commercial Analytics,PM-20,5,0,29,1,8914.0,12,0.935,0.897,9531.0,617.0,Amber
+PRJ-057,Commercial Analytics,PM-07,1,1,7,1,1328.0,12,1.042,0.996,1275.0,-53.0,Green
+PRJ-058,Infrastructure,PM-10,1,1,8,1,2157.0,12,1.047,1.003,2059.0,-98.0,Green
+PRJ-059,Finance Transformation,PM-10,2,1,10,0,1296.0,12,1.123,1.347,1155.0,-141.0,Green
+PRJ-062,Finance Transformation,PM-11,5,0,25,0,7625.0,12,0.978,0.937,7800.0,175.0,Green
+PRJ-065,Commercial Analytics,PM-08,5,0,38,3,13294.0,12,0.87,0.971,15289.0,1995.0,Red
+PRJ-073,Infrastructure,PM-15,2,0,35,0,10270.0,12,0.99,1.017,10378.0,108.0,Green
+PRJ-074,Clinical Operations,PM-01,5,1,32,1,7380.0,12,0.819,0.93,9006.0,1626.0,Red
+PRJ-075,Finance Transformation,PM-16,1,1,9,0,2649.0,12,1.015,1.007,2610.0,-39.0,Green
+PRJ-079,Infrastructure,PM-18,5,1,9,0,2111.0,12,0.908,0.921,2325.0,214.0,Amber
+PRJ-082,Clinical Operations,PM-06,4,0,15,2,2375.0,12,0.928,1.302,2558.0,183.0,Amber
+PRJ-083,Commercial Analytics,PM-18,3,0,18,3,4372.0,12,0.914,0.932,4785.0,413.0,Amber
+PRJ-084,Commercial Analytics,PM-14,3,0,15,3,2988.0,12,0.91,1.011,3284.0,296.0,Amber
+PRJ-085,Digital Health,PM-19,5,1,20,2,5568.0,12,0.868,0.962,6412.0,844.0,Red
+PRJ-086,Finance Transformation,PM-04,3,0,30,1,6622.0,12,1.043,0.999,6346.0,-276.0,Green
+PRJ-089,Infrastructure,PM-05,2,1,30,1,6078.0,12,0.897,0.951,6779.0,701.0,Red
+PRJ-092,Infrastructure,PM-10,5,0,40,0,12728.0,12,0.875,0.906,14542.0,1814.0,Red
+PRJ-095,Clinical Operations,PM-14,2,0,13,1,4911.0,12,1.076,0.993,4564.0,-347.0,Green
+PRJ-096,Finance Transformation,PM-18,3,1,37,1,7593.0,12,0.917,1.026,8278.0,685.0,Amber
+PRJ-098,Finance Transformation,PM-06,3,1,13,0,4222.0,12,0.982,1.025,4299.0,77.0,Green
+PRJ-101,Infrastructure,PM-12,4,0,31,2,8560.0,12,0.853,0.972,10030.0,1470.0,Red
+PRJ-102,Clinical Operations,PM-06,2,0,12,0,2056.0,12,1.119,0.904,1837.0,-219.0,Amber
+PRJ-103,Infrastructure,PM-16,4,1,23,1,4451.0,12,0.893,0.972,4984.0,533.0,Red
+PRJ-104,Finance Transformation,PM-15,5,1,8,1,2390.0,12,0.946,0.886,2527.0,137.0,Amber
+PRJ-105,Digital Health,PM-13,4,0,19,1,5338.0,12,0.955,1.045,5589.0,251.0,Green
+PRJ-108,Clinical Operations,PM-13,4,0,22,0,4654.0,12,0.934,1.031,4985.0,331.0,Amber
+PRJ-112,Digital Health,PM-02,5,0,10,3,2208.0,12,0.906,0.942,2438.0,230.0,Amber
+PRJ-113,Clinical Operations,PM-06,2,1,25,2,5881.0,12,0.936,0.984,6281.0,400.0,Amber
+PRJ-114,Commercial Analytics,PM-17,2,0,35,0,6326.0,12,1.101,1.033,5748.0,-578.0,Green
+PRJ-116,Clinical Operations,PM-11,2,1,21,1,3770.0,12,0.986,1.024,3823.0,53.0,Green
+PRJ-118,Commercial Analytics,PM-08,2,1,10,0,1593.0,12,1.029,1.024,1548.0,-45.0,Green
+PRJ-120,Finance Transformation,PM-08,1,0,28,0,5260.0,12,1.124,0.996,4678.0,-582.0,Green
+PRJ-121,Finance Transformation,PM-17,3,0,35,0,7574.0,12,0.902,1.06,8397.0,823.0,Amber
+PRJ-122,Infrastructure,PM-02,2,0,13,0,3417.0,12,0.994,1.058,3437.0,20.0,Green
+PRJ-123,Finance Transformation,PM-11,2,0,13,0,2442.0,12,1.109,0.944,2202.0,-240.0,Green
+PRJ-126,Infrastructure,PM-13,5,0,14,1,3025.0,12,0.912,1.093,3317.0,292.0,Amber
+PRJ-128,Digital Health,PM-02,1,0,23,0,7148.0,12,1.08,0.989,6619.0,-529.0,Green
+PRJ-129,Finance Transformation,PM-12,4,1,30,3,7374.0,12,0.804,0.94,9171.0,1797.0,Red
+PRJ-130,Finance Transformation,PM-14,4,0,27,3,6834.0,12,0.884,0.997,7729.0,895.0,Red
+PRJ-132,Clinical Operations,PM-20,3,0,23,1,4904.0,12,0.926,0.999,5295.0,391.0,Amber
+PRJ-133,Digital Health,PM-09,1,1,40,0,8207.0,12,1.042,0.921,7875.0,-332.0,Green
+PRJ-135,Commercial Analytics,PM-03,3,1,38,2,12374.0,12,0.87,0.979,14220.0,1846.0,Red
+PRJ-137,Finance Transformation,PM-13,2,1,10,0,2103.0,12,1.029,0.998,2043.0,-60.0,Green
+PRJ-139,Commercial Analytics,PM-17,1,1,18,1,2948.0,12,1.071,1.016,2754.0,-194.0,Green
+PRJ-142,Infrastructure,PM-20,3,1,9,1,2440.0,12,1.023,0.926,2385.0,-55.0,Green
+PRJ-143,Digital Health,PM-09,2,1,16,0,2116.0,12,1.085,0.634,1951.0,-165.0,Red
+PRJ-144,Clinical Operations,PM-05,4,0,8,2,1623.0,12,1.052,1.139,1543.0,-80.0,Green
+PRJ-148,Infrastructure,PM-18,1,1,38,2,8737.0,12,1.027,0.983,8505.0,-232.0,Green
+PRJ-150,Digital Health,PM-13,1,0,12,0,4554.0,12,1.11,1.069,4103.0,-451.0,Green
+PRJ-151,Commercial Analytics,PM-08,4,0,29,0,8277.0,12,0.876,0.921,9448.0,1171.0,Red
+PRJ-152,Commercial Analytics,PM-11,3,1,39,2,9944.0,12,0.935,0.884,10637.0,693.0,Amber
+PRJ-153,Finance Transformation,PM-13,1,0,34,1,11009.0,12,1.086,1.113,10141.0,-868.0,Green
+PRJ-154,Commercial Analytics,PM-05,4,0,11,2,2636.0,12,0.927,0.885,2843.0,207.0,Amber
+PRJ-155,Infrastructure,PM-01,4,1,31,0,8027.0,12,0.917,0.888,8757.0,730.0,Amber
+PRJ-157,Commercial Analytics,PM-20,5,0,20,2,4691.0,12,0.861,1.026,5446.0,755.0,Red
+PRJ-158,Finance Transformation,PM-06,4,1,22,2,4041.0,12,0.911,1.248,4437.0,396.0,Amber
+PRJ-159,Clinical Operations,PM-12,5,1,24,0,3669.0,12,0.937,1.123,3916.0,247.0,Amber
+PRJ-160,Digital Health,PM-03,1,1,37,1,11208.0,12,1.054,0.959,10635.0,-573.0,Green
+PRJ-163,Infrastructure,PM-03,4,0,32,2,4702.0,12,0.977,1.056,4815.0,113.0,Green
+PRJ-164,Commercial Analytics,PM-17,5,0,15,0,2713.0,12,1.015,1.096,2674.0,-39.0,Green
+PRJ-166,Finance Transformation,PM-19,5,0,26,0,6704.0,12,0.917,0.94,7314.0,610.0,Amber
+PRJ-167,Digital Health,PM-15,5,0,40,0,10944.0,12,0.935,0.902,11710.0,766.0,Amber
+PRJ-171,Commercial Analytics,PM-06,2,1,37,1,5974.0,12,0.961,1.023,6218.0,244.0,Green
+PRJ-172,Infrastructure,PM-06,1,0,21,0,4273.0,12,1.099,1.017,3890.0,-383.0,Green
+PRJ-174,Finance Transformation,PM-03,1,0,36,0,7090.0,12,1.124,0.87,6306.0,-784.0,Amber
+PRJ-175,Digital Health,PM-20,3,1,7,2,1716.0,12,0.983,0.894,1746.0,30.0,Amber
+PRJ-176,Clinical Operations,PM-04,1,1,32,2,6106.0,12,0.91,1.109,6707.0,601.0,Amber
+PRJ-177,Commercial Analytics,PM-18,2,0,33,1,7677.0,12,0.942,1.025,8153.0,476.0,Amber
+PRJ-183,Commercial Analytics,PM-14,5,1,14,1,5068.0,12,0.843,0.883,6009.0,941.0,Red
+PRJ-184,Commercial Analytics,PM-05,3,0,35,0,8614.0,12,0.968,1.001,8903.0,289.0,Green
+PRJ-189,Finance Transformation,PM-16,1,0,16,1,4014.0,12,0.944,0.99,4252.0,238.0,Amber
+PRJ-190,Clinical Operations,PM-08,1,1,15,2,4354.0,12,0.962,0.958,4524.0,170.0,Green
+PRJ-191,Finance Transformation,PM-19,1,0,16,2,3238.0,12,0.973,0.998,3327.0,89.0,Green
+PRJ-195,Infrastructure,PM-20,3,1,32,1,9288.0,12,0.855,0.917,10857.0,1569.0,Red
+PRJ-196,Clinical Operations,PM-05,2,1,10,0,2197.0,12,1.045,1.051,2102.0,-95.0,Green
+PRJ-197,Commercial Analytics,PM-09,3,0,18,0,3659.0,12,1.107,1.026,3307.0,-352.0,Green
+PRJ-198,Digital Health,PM-15,5,1,38,2,11050.0,12,0.827,0.825,13356.0,2306.0,Red
