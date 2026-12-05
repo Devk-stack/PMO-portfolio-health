@@ -21,7 +21,7 @@
 
 ![05 overallocation](charts/05_overallocation.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/PMO-portfolio-health/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. **Status:** 52 red, 60 amber, 88 green (red = CPI < 0.90 or SPI < 0.85).
@@ -32,9 +32,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 ## What we recommend
 - Run recovery reviews on the ten largest forecast overruns first.
 
-> **[Open the live dashboard](https://devk-stack.github.io/PMO-portfolio-health/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
-
-![Key chart](charts/01_rag_status.png)
 - Use the month-3 early-warning list to intervene before overruns lock in.
 - Rebalance staffing where over-50-hour weeks concentrate.
 
