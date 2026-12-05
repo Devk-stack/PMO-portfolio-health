@@ -27,6 +27,10 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 
 ## What we recommend
 - Run recovery reviews on the ten largest forecast overruns first.
+
+> **[Open the live dashboard](https://devk-stack.github.io/PMO-portfolio-health/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_rag_status.png)
 - Use the month-3 early-warning list to intervene before overruns lock in.
 - Rebalance staffing where over-50-hour weeks concentrate.
 
