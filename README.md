@@ -1,5 +1,9 @@
 # PMO portfolio health: where is the money at risk?
 
+> **[Open the live dashboard](https://devk-stack.github.io/PMO-portfolio-health/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_rag_status.png)
+
 > **Simulated data:** all figures in this project are generated for demonstration and clearly do not describe a real organization.
 
 ## The answer
