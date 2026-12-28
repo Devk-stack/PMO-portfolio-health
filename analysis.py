@@ -58,7 +58,7 @@ readme.write(os.path.join(HERE,'README.md'),"PMO portfolio health: where is the 
   f"**Capacity risk:** {over.iloc[0].role}s exceed 50 hours in {over.iloc[0].over_50h_pct:.0f}% of staff-weeks across {nT:,} timesheet rows."],
  ["Run recovery reviews on the ten largest forecast overruns first.","Use the month-3 early-warning list to intervene before overruns lock in.","Rebalance staffing where over-50-hour weeks concentrate."],
  "1. Generate a reproducible simulated portfolio (`generate_data.py`).\n2. Compute CPI, SPI, EAC and RAG per project with SQL window functions (DuckDB).\n3. Roll up by program and analyse timesheets for over-allocation.\n4. Train a random-forest early-warning model on month-3 signals with 5-fold CV (see `ML_EXPLAINED.md`).",
- SRC,[("generate_data.py","Builds the simulated data"),("analysis.py","Pipeline"),("queries.sql","SQL (EVM, rollups, over-allocation)"),("ML_EXPLAINED.md","Plain-English guide + interview Q&A"),("dashboard.html","Interactive dashboard"),("charts/","Five charts"),("excel/","Formula dashboard + native PivotTables"),("data/","Inputs and outputs")],
+ SRC,[("generate_data.py","Builds the simulated data"),("analysis.py","Pipeline"),("queries.sql","SQL (EVM, rollups, over-allocation)"),("ML_EXPLAINED.md","Plain-English guide"),("dashboard.html","Interactive dashboard"),("charts/","Five charts"),("excel/","Formula dashboard + native PivotTables"),("data/","Inputs and outputs")],
  "pip install pandas numpy scikit-learn matplotlib plotly xlsxwriter duckdb\npython generate_data.py && python analysis.py",synthetic=True,
  caveat="Simulated. Drivers of overrun were built into the generator, so the model result shows the method works, not what drives real overruns.")
 print("DONE")

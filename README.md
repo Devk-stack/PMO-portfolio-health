@@ -4,14 +4,12 @@
 
 ![Key chart](charts/01_rag_status.png)
 
-> **Simulated data:** all figures in this project are generated for demonstration and clearly do not describe a real organization.
+> **Simulated data.** I generated the data for this project; it does not describe a real company.
 
-## The answer
-**52 of 200 projects are red and the portfolio forecasts a $64.4M cost overrun (5.8%) on $1110M of budget.** Commercial Analytics carries the most overrun ($16.2M).
+## Summary
+52 of 200 projects are red and the portfolio forecasts a $64.4M cost overrun (5.8%) on $1110M of budget. Commercial Analytics carries the most overrun ($16.2M).
 
 ## Charts
-
-![01 rag status](charts/01_rag_status.png)
 
 ![02 cpi spi](charts/02_cpi_spi.png)
 
@@ -23,13 +21,13 @@
 
 *Interactive dashboard: [open it live](https://devk-stack.github.io/PMO-portfolio-health/dashboard.html) (also in the repo as `dashboard.html`).*
 
-## What we found
+## Findings
 1. **Status:** 52 red, 60 amber, 88 green (red = CPI < 0.90 or SPI < 0.85).
 2. **Ten projects** account for $21.1M, 26% of the positive forecast overrun.
 3. **Early warning:** by month 3 the model reaches AUC 0.96 versus 0.98 for the naive rule 'flag low CPI'; reviewing the top 20% of projects covers 69% of eventual overruns (27% of projects overrun by >10%). The simple CPI rule is as good, so use the rule.
 4. **Capacity risk:** Analysts exceed 50 hours in 2% of staff-weeks across 149,581 timesheet rows.
 
-## What we recommend
+## Recommendations
 - Run recovery reviews on the ten largest forecast overruns first.
 
 - Use the month-3 early-warning list to intervene before overruns lock in.
@@ -37,7 +35,7 @@
 
 > **Data note:** Simulated. Drivers of overrun were built into the generator, so the model result shows the method works, not what drives real overruns.
 
-## How we got there
+## Method
 1. Generate a reproducible simulated portfolio (`generate_data.py`).
 2. Compute CPI, SPI, EAC and RAG per project with SQL window functions (DuckDB).
 3. Roll up by program and analyse timesheets for over-allocation.
@@ -45,19 +43,19 @@
 
 **Data:** SIMULATED PMO data: 200 projects, 2,400 monthly earned-value reports, ~150k timesheet rows (generate_data.py, seed 7)
 
-## What is in this folder
+## Files
 | File | Purpose |
 |---|---|
 | `generate_data.py` | Builds the simulated data |
 | `analysis.py` | Pipeline |
 | `queries.sql` | SQL (EVM, rollups, over-allocation) |
-| `ML_EXPLAINED.md` | Plain-English guide + interview Q&A |
+| `ML_EXPLAINED.md` | Plain-English guide |
 | `dashboard.html` | Interactive dashboard |
 | `charts/` | Five charts |
 | `excel/` | Formula dashboard + native PivotTables |
 | `data/` | Inputs and outputs |
 
-## Reproduce
+## Run it
 ```bash
 pip install pandas numpy scikit-learn matplotlib plotly xlsxwriter duckdb
 python generate_data.py && python analysis.py
